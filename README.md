@@ -1,9 +1,12 @@
 # Flash Crypto Tools  
 <p align="center">
-  <img src="https://cdn.simpleicons.org/solana" width="24" height="24" />
-  <img src="https://cdn.simpleicons.org/tether" width="24" height="24" />
-  <img src="https://cdn.simpleicons.org/ethereum" width="24" height="24" />
-  <img src="https://cdn.simpleicons.org/bitcoin" width="24" height="24" />
+  <img src="https://cdn.simpleicons.org/solana" width="40" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tether" width="40" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/ethereum" width="40" height="40" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/bitcoin" width="40" height="40" />
 </p>
 
 ## Introduction  
