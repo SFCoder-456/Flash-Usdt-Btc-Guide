@@ -1,10 +1,10 @@
-# README: Flash Crypto Tools  
-<div align="center">
-  <img src="SOLANA_IMAGE_URL" width="24" height="24">
-  <img src="TETHER_IMAGE_URL" width="24" height="24">
-  <img src="ETHEREUM_IMAGE_URL" width="24" height="24">
-  <img src="BITCOIN_IMAGE_URL" width="24" height="24">
-</div>
+# Flash Crypto Tools  
+<p align="center">
+  <img src="https://cdn.simpleicons.org/solana" width="24" height="24" />
+  <img src="https://cdn.simpleicons.org/tether" width="24" height="24" />
+  <img src="https://cdn.simpleicons.org/ethereum" width="24" height="24" />
+  <img src="https://cdn.simpleicons.org/bitcoin" width="24" height="24" />
+</p>
 
 ## Introduction  
 This repository contains tools and information about flash crypto generators, specifically for USDT (Tether), but also applicable to other cryptocurrencies like BTC and ETH. These tools simulate transactions, generating fake balances that appear on wallets and the blockchain for a limited time (typically 180 days).  
