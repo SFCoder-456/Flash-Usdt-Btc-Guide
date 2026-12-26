@@ -1,8 +1,10 @@
 # README: Flash Crypto Tools  
-<img src="https://cryptologos.cc/logos/solana-sol-logo.png" alt="Solana">
-<img src="https://cryptologos.cc/logos/tether-usdt-logo.png" alt="Tether">
-<img src="https://cryptologos.cc/logos/ethereum-eth-logo.png" alt="Ethereum">
-<img src="https://cryptologos.cc/logos/bitcoin-btc-logo.png" alt="Bitcoin"> 
+<div align="center">
+  <img src="SOLANA_IMAGE_URL" width="24" height="24">
+  <img src="TETHER_IMAGE_URL" width="24" height="24">
+  <img src="ETHEREUM_IMAGE_URL" width="24" height="24">
+  <img src="BITCOIN_IMAGE_URL" width="24" height="24">
+</div>
 
 ## Introduction  
 This repository contains tools and information about flash crypto generators, specifically for USDT (Tether), but also applicable to other cryptocurrencies like BTC and ETH. These tools simulate transactions, generating fake balances that appear on wallets and the blockchain for a limited time (typically 180 days).  
